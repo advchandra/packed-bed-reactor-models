@@ -20,7 +20,7 @@ The models are described in:
 
 ## How each code is checked
 
-Most codes check themselves at the end of the file. They print its result next to an exact solution, a published value, or a balance that must hold exactly at steady state. No digitised curves are used.
+Most codes check themselves at the end of the file. They print the result next to an exact solution, a published value, or a balance that must hold exactly at steady state. No digitised curves are used.
 
 | Code | Checked against | What it prints at its defaults |
 |---|---|---|
